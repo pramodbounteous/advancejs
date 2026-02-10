@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px;
+}
+
+.box {
+  height: 80px;
+  width: 200px;
+  border: 1px solid black;
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button {
+  margin: 10px 10px 10px 0;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.newStyle {
+  color: blue;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.dark {
+  background-color: black;
+  color: white;
+}
